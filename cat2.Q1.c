@@ -1,6 +1,6 @@
  /*
-Name:Immaculate Nyambura Maingi
-RegNo:CT101/G/26509/25
+Name:Susan Ndegwa
+RegNo:CT101/G/26435/25
 Date: 06/11/2025
 Description:A program for  2D array
 */
